@@ -1,0 +1,19 @@
+# Local analysis notebooks
+*.ipynb
+.ipynb_checkpoints/
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated outputs and local tools
+figures/
+output/
+tmp/
+
+# Editor and operating-system files
+.vscode/
+.DS_Store
+Thumbs.db
