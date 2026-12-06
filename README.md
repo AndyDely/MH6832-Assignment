@@ -8,6 +8,13 @@ The project uses a fixed menu of dollar allocations across 20 independent stocks
 
 Tested with Python 3.10.20. The dependency versions in requirements.txt match the environment used for the reported results.
 
+Clone the repository, or download its ZIP archive and open the extracted directory:
+
+~~~powershell
+git clone https://github.com/AndyDely/MH6832-Assignment.git
+cd MH6832-Assignment
+~~~
+
 ~~~powershell
 python -m pip install -r requirements.txt
 ~~~
@@ -25,10 +32,12 @@ python main_monte_carlo.py --show
 ~~~
 
 - main_value_iteration.py runs value iteration.
-- main_policy_iteration.py runs policy iteration. The optional --compare-vi flag also runs VI on the same model and compares values and actions.
+- main_policy_iteration.py runs policy iteration, displays Figure 2 with --show, and prints Table 1 for wealth 20, 50 and 79: the initial, first-improved and final allocations. The optional --compare-vi flag also runs VI on the same model and compares values and actions.
 - main_monte_carlo.py runs all three MC experiments, checkpoint evaluations and the two final exit tests.
 
 The MC entry point uses the full training budget by default and simulates every episode until exit. Some episodes are long.
+
+The three commands reproduce Figure 1; Figure 2 and Table 1; and Figure 3 and Table 2, respectively. Close a displayed figure window to return to the terminal. The console reports the final initial-state values and convergence information; MC also prints the first and last checkpoint actions and the fresh-episode exit statistics.
 
 Use --no-plot to skip creating figures. The MC entry point also accepts --quiet to suppress checkpoint progress. --show and --no-plot cannot be combined.
 
